@@ -17,6 +17,6 @@ Muse 主动性学习 skill：遇到不会的，第一反应是去学，不装死
 
 ## 许可证
 
-PolyForm Noncommercial 1.0.0：个人免费使用，禁止商业使用。见 `LICENSE`。
+MIT License，见 `LICENSE`。
 
 作者：HoneyBiu（X）/ Rick-newbit（GitHub）
